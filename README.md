@@ -336,6 +336,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0197-rising-temperature](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/0197-rising-temperature/) | Easy |
 | [0511-game-play-analysis-i](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/0511-game-play-analysis-i/) | Easy |
 | [0577-employee-bonus](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/0577-employee-bonus/) | Easy |
+| [1251-average-selling-price](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/1251-average-selling-price/) | Easy |
 ## Bubble Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
