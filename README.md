@@ -69,6 +69,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0867-transpose-matrix](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/0867-transpose-matrix/) | Easy |
 | [0950-reveal-cards-in-increasing-order](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
+| [1578-minimum-time-to-make-rope-colorful](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/1578-minimum-time-to-make-rope-colorful/) | Medium |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/1685-sum-of-absolute-differences-in-a-sorted-array/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -167,6 +168,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0509-fibonacci-number](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/0509-fibonacci-number/) | Easy |
 | [0583-delete-operation-for-two-strings](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/0583-delete-operation-for-two-strings/) | Medium |
 | [0646-maximum-length-of-pair-chain](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
+| [1578-minimum-time-to-make-rope-colorful](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/1578-minimum-time-to-make-rope-colorful/) | Medium |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -204,6 +206,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0609-find-duplicate-file-in-system](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/0609-find-duplicate-file-in-system/) | Medium |
 | [0721-accounts-merge](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/0721-accounts-merge/) | Medium |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
+| [1578-minimum-time-to-make-rope-colorful](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/1578-minimum-time-to-make-rope-colorful/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -431,6 +434,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0179-largest-number](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/0179-largest-number/) | Medium |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
 | [0646-maximum-length-of-pair-chain](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
+| [1578-minimum-time-to-make-rope-colorful](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/1578-minimum-time-to-make-rope-colorful/) | Medium |
 ## Algorithm X
 | Problem Name | Difficulty |
 | ------- | ------- |
