@@ -75,6 +75,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/1578-minimum-time-to-make-rope-colorful/) | Medium |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/1685-sum-of-absolute-differences-in-a-sorted-array/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3842-toggle-light-bulbs](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Hash Table
@@ -100,6 +101,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0460-lfu-cache](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/0460-lfu-cache/) | Hard |
 | [0609-find-duplicate-file-in-system](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/0609-find-duplicate-file-in-system/) | Medium |
 | [0721-accounts-merge](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/0721-accounts-merge/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
@@ -222,6 +224,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/1578-minimum-time-to-make-rope-colorful/) | Medium |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/1689-partitioning-into-minimum-number-of-deci-binary-numbers/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3894-traffic-signal-color](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -541,6 +544,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0229-majority-element-ii](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/0229-majority-element-ii/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
