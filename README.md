@@ -101,6 +101,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0460-lfu-cache](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/0460-lfu-cache/) | Hard |
 | [0609-find-duplicate-file-in-system](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/0609-find-duplicate-file-in-system/) | Medium |
 | [0721-accounts-merge](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/0721-accounts-merge/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Linked List
@@ -223,6 +224,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1147-longest-chunked-palindrome-decomposition](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/1147-longest-chunked-palindrome-decomposition/) | Hard |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/1578-minimum-time-to-make-rope-colorful/) | Medium |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/1689-partitioning-into-minimum-number-of-deci-binary-numbers/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3894-traffic-signal-color](https://github.com/mdshahjadms0786-sys/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
